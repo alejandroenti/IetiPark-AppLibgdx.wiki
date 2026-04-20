@@ -16,6 +16,8 @@ The design chosen for this game is a colorful pixelated simplistic style, with t
 ### Decoration
 <img width="150" height="50" alt="cloud_1" src="https://github.com/user-attachments/assets/60a1beac-8f07-441e-8827-2ca69f8107b9" />
 <img width="119" height="63" alt="cloud_2" src="https://github.com/user-attachments/assets/0ec13656-aee7-4895-9cbe-f97e87f9db99" />
+<img width="75" height="122" alt="molino_1" src="https://github.com/user-attachments/assets/c52189c5-dc3a-4d07-b118-a8ed4fac08be" />
+<img width="136" height="138" alt="aspa_1" src="https://github.com/user-attachments/assets/8d327413-5a87-4a5e-afaf-12da6add356a" />
 
 
 ### Items
